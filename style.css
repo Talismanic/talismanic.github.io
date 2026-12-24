@@ -85,6 +85,8 @@ h1 ins { color: var(--add); text-decoration: none }
 .lede { max-width: 54ch; margin-top: 1.6rem; font-size: clamp(1.03rem, 1.27vw, 1.125rem); line-height: 1.52; color: var(--light); text-wrap: pretty }
 .lede + .lede { margin-top: .8rem }
 .lede strong { color: var(--white); font-weight: 550; white-space: nowrap }
+.lede a { color: var(--add); font-weight: 550; white-space: nowrap }
+.lede a:hover { color: var(--white) }
 .landscape { position: absolute; display: block; width: 52%; height: auto; top: 50%; transform: translateY(-50%); right: -3%; pointer-events: none }
 .actions, .links, .btn { display: flex; align-items: center }
 .actions { margin-top: 2rem; gap: .8rem; flex-wrap: wrap }
@@ -146,6 +148,8 @@ h1 ins { color: var(--add); text-decoration: none }
 
 /* Experience & background */
 .exp, .skills { background: var(--soft) }
+.exp .section-head { flex-direction: column; align-items: flex-start }
+.research h2, .exp h2 { text-wrap: balance }
 .role, .sk div { display: grid; grid-template-columns: minmax(0, 30%) minmax(0, 1fr); gap: .7rem 3rem; padding: 1.8rem 0; border-top: 1px solid var(--line) }
 .role h3 { font-size: 1.17rem }
 .org { font-weight: 500; margin-top: .2rem }
@@ -253,9 +257,9 @@ h1 ins { color: var(--add); text-decoration: none }
   .extra, .extra>div:last-child ul { grid-template-columns: 1fr }
   .extra { margin-top: 1.7rem; gap: 2rem }
   .contact-foot { margin-top: 2.4rem }
-  .exp .section-head { flex-direction: column; align-items: flex-start }
 }
 @media (max-width: 520px) {
+  .research h2, .exp h2 { font-size: clamp(1.5rem, 7.5vw, 2rem) }
   .bar-in { gap: .3rem }
   .brand { gap: .5rem; font-size: clamp(.88rem, 4.35vw, 1.11rem) }
   .brand svg { width: 26px; height: 26px }
