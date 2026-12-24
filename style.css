@@ -180,8 +180,6 @@ h1 ins { color: var(--add); text-decoration: none }
 .extra a { overflow-wrap: anywhere }
 .contact .section-head { margin-bottom: 1.35rem }
 .contact h2 { font-size: clamp(2.5rem, 5vw, 4.5rem) }
-.contact .address { font-size: clamp(.9rem, 3.8vw, 1.55rem); text-decoration: none; color: var(--add); overflow-wrap: anywhere }
-.contact .address:hover { text-decoration: underline }
 .contact-foot { display: flex; flex-wrap: wrap; margin-top: 3.5rem; padding-top: 1.7rem; border-top: 1px solid var(--rule); align-items: center; justify-content: space-between; gap: 1.3rem; color: var(--light); font-size: .96rem }
 .contact-foot .icon { margin-right: .3rem }
 
@@ -282,7 +280,6 @@ h1 ins { color: var(--add); text-decoration: none }
 }
 @media (max-width: 370px) {
   .btn { padding-inline: .7rem; gap: .4rem; font-size: .9rem }
-  .actions .links { justify-content: space-between; gap: .35rem }
   .actions .links a { font-size: .83rem }
   .diff-tabs button { padding-inline: .5rem; font-size: .8rem }
   .diff figcaption,.diff-tabs,.diff-body p,.diff code span,.note,.bars { padding-inline: .7rem }
