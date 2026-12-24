@@ -1,12 +1,29 @@
-# talismanic.github.io
+# Mohammed Mehedi Hasan
 
-Personal website of Mohammed Mehedi Hasan. Plain HTML, CSS and JavaScript with no build step.
+[Visit my website](https://talismanic.github.io/)
 
-Preview locally with `python3 -m http.server 8000 --bind 127.0.0.1` and open http://127.0.0.1:8000/.
+I study how coding models edit software and how reliably AI agents use tools. My website brings together that research and a decade of experience building systems and leading engineering teams.
 
-- `index.html` contains the profile, research examples, publications and work history.
-- `style.css` controls the layout and color themes.
-- `script.js` handles theme preferences, navigation, research examples, publication visibility and experience filters.
-- `landscape.js` draws the decorative loss landscape once on page load.
+## Explore the site
 
-In Experience, each bullet’s `data-t` values (`training`, `agents`, `platform`, `leadership`) control which filters show it. Each role initially shows up to two matching bullets, with an option to expand the rest. Update citation counts and the date in Publications together.
+- [Research](https://talismanic.github.io/#research) — Compare a model’s patch with a developer’s solution and explore findings from my studies of AI agents.
+- [Experience](https://talismanic.github.io/#experience) — Browse my work in post-training, AI agents, platform engineering and leadership.
+- [Publications](https://talismanic.github.io/#publications) — Find papers, preprints and citation counts.
+- [Skills and background](https://talismanic.github.io/#skills) — Explore my technical skills, education and open-source projects.
+
+## How the site works
+
+GitHub Pages serves the site directly from plain HTML, CSS and JavaScript. There is no build step.
+
+| File | Purpose |
+| --- | --- |
+| [`index.html`](index.html) | Page content, research examples and metadata |
+| [`style.css`](style.css) | Responsive layout, typography and color themes |
+| [`script.js`](script.js) | Navigation, theme preferences, interactive examples and filters |
+| [`landscape.js`](landscape.js) | The wireframe illustration at the top of the page |
+
+## Updating the content
+
+In `index.html`, each experience bullet uses a `data-t` attribute with one or more space-separated tags such as `training`, `agents`, `platform` or `leadership`. The page opens with Post-training selected and previews up to two matching highlights per role.
+
+When refreshing citation counts, update the date in the Publications section at the same time.
