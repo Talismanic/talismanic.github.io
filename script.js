@@ -93,7 +93,7 @@ reveal.addEventListener('click', () => {
   reveal.textContent = archive.hidden ? showMore : 'Show fewer publications';
 });
 
-// Preview the first two matching highlights for each role in every filter.
+// Post-training shows every match. Other filters preview two highlights per role.
 const previewLimit = 2;
 const lens = document.querySelector('.lens');
 const statusLine = document.getElementById('lens-status');
@@ -121,7 +121,7 @@ function prepareRole(role) {
   return function filterRole(name) {
     const matches = items.filter(item => name === 'all' || item.dataset.t.split(' ').includes(name));
     items.forEach(item => item.hidden = !matches.includes(item));
-    extraItems = matches.slice(previewLimit);
+    extraItems = name === 'training' ? [] : matches.slice(previewLimit);
     button.hidden = extraItems.length === 0;
     expand(false);
     role.hidden = matches.length === 0;

@@ -24,6 +24,6 @@ GitHub Pages serves the site directly from plain HTML, CSS and JavaScript. There
 
 ## Updating the content
 
-In `index.html`, each experience bullet uses a `data-t` attribute with one or more space-separated tags such as `training`, `agents`, `platform` or `leadership`. The page opens with Post-training selected and previews up to two matching highlights per role.
+In `index.html`, each experience bullet uses a `data-t` attribute with one or more space-separated tags such as `training`, `agents`, `platform` or `leadership`. The page opens with Post-training selected and all matching highlights visible. Other filters preview up to two highlights per role.
 
 When refreshing citation counts, update the date in the Publications section at the same time.
