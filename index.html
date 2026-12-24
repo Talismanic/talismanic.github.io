@@ -10,12 +10,19 @@
 <meta property="og:title" content="Mohammed Mehedi Hasan">
 <meta property="og:description" content="I spent a decade building systems used by millions. Now I teach models and agents to engineer software.">
 <meta property="og:url" content="https://talismanic.github.io/">
-<meta name="theme-color" content="#0e3b32">
+<meta name="theme-color" content="#07362f">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&family=Spline+Sans+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="style.css">
+<noscript>
+  <style>
+    .bar { position: static }
+    .hero-copy { width: min(100%, 40rem) }
+    .bar nav { gap: 0 1rem }
+  </style>
+</noscript>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -37,146 +44,212 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="email" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 13.4A9 9 0 0 1 10.6 3.1a9 9 0 1 0 10.3 10.3Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4m0-14.2-1.4 1.4M6.3 17.7l-1.4 1.4"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+  <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-7 7 7-7 7 7"/></symbol>
+  <symbol id="code" viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6m-3-15-4 18"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 2 3.5 5.5V12c0 5 5 8.5 8.5 10 3.5-1.5 8.5-5 8.5-10V5.5ZM8 12l2.8 2.8L16 9.5"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.6"/></symbol>
+  <symbol id="scholar" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 1 0 10l4.65 3.8a7.7 7.7 0 0 1 14.7 0L24 10Z"/><circle cx="12" cy="16" r="6.5" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="linkedin" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3" fill="currentColor" stroke="none"/><g stroke="var(--deep)" stroke-width="2.6" stroke-linecap="butt"><path d="M7 10v8M11.4 10v8m0-4.6c0-3.4 5.7-3.9 5.7 0V18"/></g><circle cx="7" cy="6.9" r="1.5" fill="var(--deep)" stroke="none"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9A11.1 11.1 0 0 0 8.5 22.5c.55.1.75-.24.75-.53v-2.1c-3.1.67-3.75-1.32-3.75-1.32-.5-1.29-1.23-1.63-1.23-1.63-1-.7.08-.68.08-.68 1.12.08 1.7 1.15 1.7 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.71-1.49-2.48-.28-5.08-1.24-5.08-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.49-1.42.11-2.95 0 0 .95-.3 3.07 1.14a10.7 10.7 0 0 1 5.6 0c2.11-1.44 3.06-1.14 3.06-1.14.61 1.53.23 2.67.12 2.95.72.78 1.15 1.78 1.15 3 0 4.29-2.6 5.23-5.09 5.51.4.35.76 1.03.76 2.08v3.08c0 .3.19.64.76.53A11.1 11.1 0 0 0 12 .9Z"/></symbol>
+</svg>
 
 <header class="bar">
   <div class="wrap bar-in">
-    <a class="brand" href="#top">Mehedi Hasan</a>
-    <nav aria-label="Main">
-      <a href="#experience">Experience</a>
+    <a class="brand" href="#top">
+      <svg width="33" height="33" viewBox="0 0 34 34" aria-hidden="true">
+        <path d="M1 9h16" stroke="var(--rm)" stroke-width="4.5"/>
+        <path d="M14 22h18M23 13v18" stroke="var(--add)" stroke-width="4.5"/>
+      </svg>
+      Mohammed Mehedi Hasan
+    </a>
+    <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav" hidden><svg class="icon" aria-hidden="true"><use href="#menu"/></svg><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    <nav id="nav" aria-label="Main">
       <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
       <a href="#publications">Publications</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </nav>
+    <button class="theme" aria-label="Dark mode" aria-pressed="false" hidden><svg class="icon" aria-hidden="true"><use href="#moon"/></svg><svg class="icon" aria-hidden="true"><use href="#sun"/></svg></button>
   </div>
 </header>
 
 <main id="main">
 <section class="hero" id="top">
   <div class="wrap">
-    <p class="who">Mohammed Mehedi Hasan</p>
-    <h1>I spent a decade building systems used by millions. Now I teach models and agents to <del>write code</del> <ins>engineer software</ins>.</h1>
-    <div class="hero-foot">
-      <p class="lede">PhD candidate at Queen’s University and LLM research intern at Huawei Canada, working on post-training for coding models and the reliability of AI agents. Before that, I was Engineering Director at ShopUp, leading 26 engineers, and a technical lead at Telenor’s Grameenphone.</p>
-      <div class="hero-act">
-        <a class="btn" href="mailto:mohammedmehedi.hasan@queensu.ca">Email me</a>
-        <ul class="links">
-          <li><a href="https://www.linkedin.com/in/mehedimdhasan/" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://scholar.google.com/citations?user=uIhYEXQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
-          <li><a href="https://github.com/Talismanic" target="_blank" rel="noopener">GitHub</a></li>
-        </ul>
-        <p class="where">Kingston, Ontario. PhD expected Winter 2027.</p>
+    <div class="hero-main">
+      <div class="hero-copy">
+        <h1><span>I spent a decade building systems used by millions.</span> Now I teach models and agents to <del aria-hidden="true">write code</del> <ins>engineer software</ins>.</h1>
+        <p class="lede">As a PhD candidate at <strong>Queen’s University</strong> and an LLM research intern at <strong>Huawei Canada</strong>, I train models to remove obsolete code and study how reliably AI agents use tools.</p>
+        <p class="lede">Before that, I led 26 engineers across two countries as Engineering Director at <strong>ShopUp</strong>. Earlier, I was a technical lead at <strong>Telenor’s Grameenphone</strong>, where I started my career as a management trainee.</p>
+        <div class="actions">
+          <a class="btn" href="mailto:mohammedmehedi.hasan@queensu.ca"><svg class="icon" aria-hidden="true"><use href="#email"/></svg> Email me</a>
+          <ul class="links">
+            <li><a href="https://www.linkedin.com/in/mehedimdhasan/" target="_blank" rel="noopener" title="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg><span class="sr">LinkedIn</span></a></li>
+            <li><a href="https://scholar.google.com/citations?user=uIhYEXQAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Google Scholar"><svg class="icon" aria-hidden="true"><use href="#scholar"/></svg><span class="sr">Google Scholar</span></a></li>
+            <li><a href="https://github.com/Talismanic" target="_blank" rel="noopener" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg><span class="sr">GitHub</span></a></li>
+          </ul>
+        </div>
       </div>
+      <canvas class="landscape" hidden width="1200" height="900" aria-hidden="true"></canvas>
     </div>
+
+    <dl class="highlights" aria-label="Selected results">
+      <div><dt>+5.3 <span title="percentage points">pp</span></dt><dd>on SWE-bench Verified<br>with a 7B model</dd></div>
+      <div><dt>1,899</dt><dd>MCP servers<br>analyzed</dd></div>
+      <div><dt>40M</dt><dd>daily active users<br>at Telenor</dd></div>
+      <div><dt>26</dt><dd>engineers led<br>at ShopUp</dd></div>
+    </dl>
   </div>
 </section>
 
-<section class="fit wrap" aria-labelledby="fit-h">
-  <h2 id="fit-h">Proven strengths</h2>
-  <div class="fit-grid">
+<section class="research wrap section" id="research" aria-labelledby="res-h">
+  <div class="section-head">
+    <h2 id="res-h">Selected research</h2>
+    <a class="more" href="#publications">Publications <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+  </div>
+  <div class="res-grid">
     <article>
-      <h3>LLM post-training</h3>
-      <p>I find specific weaknesses in coding models, then build the data that fixes them.</p>
-      <dl>
-        <div><dt>+5.3 pp</dt><dd>on SWE-bench Verified by teaching a 7B model to delete code. <a href="https://arxiv.org/html/2607.28887v2" target="_blank" rel="noopener">Accepted at AAAI 2027</a></dd></div>
-        <div><dt>+18 pp</dt><dd>on RefactorBench by teaching a 92B model to refactor. <a href="https://arxiv.org/html/2610.33851v1" target="_blank" rel="noopener">Accepted at ICSE-SEIP 2027</a></dd></div>
-        <div><dt>+10 pp</dt><dd>on EditBench for a 35B model, using test-driven rejection sampling</dd></div>
-      </dl>
-      <a class="more" href="#experience" data-lens="training">See post-training work</a>
+      <h3><svg class="icon" aria-hidden="true"><use href="#code"/></svg>Teaching models to delete code</h3>
+      <p>When asked to remove a feature, models often hide it behind a flag. We found this pattern in an estimated 29% of passing patches and built CanItDelete to measure it.</p>
+      <figure class="diff">
+        <figcaption>Remove support for v1 configs.</figcaption>
+        <div class="diff-tabs" role="group" aria-label="Whose patch to show" hidden>
+          <button type="button" data-diff="model">Model patch</button>
+          <button type="button" data-diff="human">Developer patch</button>
+        </div>
+        <div class="panes">
+          <div class="diff-body" data-pane="model">
+<pre><code><span>  def load(path):</span>
+<span>      cfg = read(path)</span>
+<span class="rm">-     if cfg.v == 1:</span>
+<span class="ad">+     if USE_V1 and cfg.v == 1:</span>
+<span>          cfg = migrate_v1(cfg)</span>
+<span>      return validate(cfg)</span></code></pre>
+            <p>Tests pass, but the model keeps the old code behind a flag.</p>
+          </div>
+          <div class="diff-body" data-pane="human">
+<pre><code><span>  def load(path):</span>
+<span>      cfg = read(path)</span>
+<span class="rm">-     if cfg.v == 1:</span>
+<span class="rm">-         cfg = migrate_v1(cfg)</span>
+<span>      return validate(cfg)</span>
+<span> </span></code></pre>
+            <p>Tests pass and the migration code is gone.</p>
+          </div>
+        </div>
+        <p class="note">Illustrative Python example.</p>
+      </figure>
+      <p>Training a 7B model on deletion tasks cut its rate of deletion avoidance by 13.9 percentage points.</p>
+      <a class="more" href="https://arxiv.org/html/2607.28887v2" target="_blank" rel="noopener">Read the AAAI 2027 paper <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
     </article>
     <article>
-      <h3>AI agents and MCP</h3>
-      <p>I study how agents use tools, where that breaks, and how to test it.</p>
-      <dl>
-        <div><dt>1,899</dt><dd>MCP servers analyzed for security and maintainability</dd></div>
-        <div><dt>+5.85 pp</dt><dd>median agent task success from better tool descriptions</dd></div>
-        <div><dt>439</dt><dd>agentic apps and 39 agent frameworks studied to identify 10 testing patterns</dd></div>
-      </dl>
-      <a class="more" href="#experience" data-lens="agents">See agent work</a>
-    </article>
-    <article>
-      <h3>Platform engineering</h3>
-      <p>I build and run production systems for telecom, fintech and logistics.</p>
-      <dl>
-        <div><dt>40M</dt><dd>daily active users on systems I built and operated at Telenor</dd></div>
-        <div><dt>99.98%</dt><dd>availability at 500,000 orders a day at Grameenphone</dd></div>
-        <div><dt>91%</dt><dd>precision, at 70% recall, catching bugs and vulnerabilities in a <b>Software Factory</b></dd></div>
-      </dl>
-      <a class="more" href="#experience" data-lens="platform">See platform work</a>
-    </article>
-    <article>
-      <h3>Leadership</h3>
-      <p>I have led volunteers, engineering teams, budgets and due diligence.</p>
-      <dl>
-        <div><dt>26</dt><dd>engineers led across two countries as Engineering Director at ShopUp</dd></div>
-        <div><dt>3</dt><dd>DevOps teams guided as technical lead at Grameenphone</dd></div>
-        <div><dt>7</dt><dd>units coordinated as Vice President of the BUET Zone at BADHAN, a volunteer blood donors’ organization</dd></div>
-      </dl>
-      <a class="more" href="#experience" data-lens="leadership">See leadership work</a>
+      <h3><svg class="icon" aria-hidden="true"><use href="#shield"/></svg>Making agents reliable</h3>
+      <p>How much can an agent trust its tools? We studied the security of Model Context Protocol (MCP) servers, the instructions agents receive and the tests developers write.</p>
+      <figure class="diff">
+        <figcaption>Where do agents fail?</figcaption>
+        <div class="diff-tabs" role="group" aria-label="Which study to show" hidden>
+          <button type="button" data-diff="security">Security</button>
+          <button type="button" data-diff="descriptions">Descriptions</button>
+          <button type="button" data-diff="testing">Testing</button>
+        </div>
+        <div class="panes">
+          <div class="diff-body" data-pane="security">
+            <p class="cap">Share of scanned MCP servers with each problem</p>
+            <ul class="bars">
+              <li style="--v:66%"><span>Serious code smells</span><b>66%</b></li>
+              <li style="--v:14.4%"><span>Bugs</span><b>14.4%</b></li>
+              <li style="--v:7.2%"><span>Security vulnerabilities</span><b>7.2%</b></li>
+              <li style="--v:5.5%"><span>Tool poisoning</span><b>5.5%</b></li>
+            </ul>
+            <p>Only the MCP-specific scan caught tool poisoning. <a href="https://dl.acm.org/doi/abs/10.1145/3814959" target="_blank" rel="noopener">Read the paper</a></p>
+          </div>
+          <div class="diff-body" data-pane="descriptions">
+            <p class="cap">Share of 856 MCP tool descriptions with each flaw</p>
+            <ul class="bars">
+              <li style="--v:89.8%"><span>Limitations not stated</span><b>89.8%</b></li>
+              <li style="--v:89.3%"><span>No usage guidelines</span><b>89.3%</b></li>
+              <li style="--v:84.3%"><span>Unclear parameters</span><b>84.3%</b></li>
+              <li style="--v:56%"><span>Unclear purpose</span><b>56%</b></li>
+            </ul>
+            <p>Most descriptions left out limitations and usage guidelines. <a href="https://dl.acm.org/doi/abs/10.1145/3858625" target="_blank" rel="noopener">Read the paper</a></p>
+          </div>
+          <div class="diff-body" data-pane="testing">
+            <p class="cap">Share of testing effort in agent projects, by component</p>
+            <ul class="bars">
+              <li style="--v:70%"><span>Tools and workflows</span><b>over 70%</b></li>
+              <li style="--v:5%"><span>Model planning</span><b>under 5%</b></li>
+              <li style="--v:1%"><span>Prompts</span><b>about 1%</b></li>
+            </ul>
+            <p>The least predictable parts get the least testing. <a href="https://link.springer.com/article/10.1007/s10664-026-10857-9" target="_blank" rel="noopener">Read the paper</a></p>
+          </div>
+        </div>
+        <p class="note">Figures from our published studies.</p>
+      </figure>
+      <p>Improving tool descriptions alone raised median task success by 5.85 percentage points, though agents took more steps.</p>
+      <a class="more" href="https://doi.org/10.1145/3858625" target="_blank" rel="noopener">Read the TOSEM paper <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
     </article>
   </div>
 </section>
 
-<section class="exp" id="experience" aria-labelledby="exp-h">
+<section class="exp section" id="experience" aria-labelledby="exp-h">
   <div class="wrap">
-    <h2 id="exp-h">Experience</h2>
-    <p class="intro">From management trainee to director in seven years, then a PhD on the AI agents and coding models now changing how software gets built.</p>
-
-    <ol class="path" aria-label="Career path, 2014 to today">
-      <li style="--m:13"><a href="#r-trainee"><span>2014</span>Management Trainee</a></li>
-      <li style="--m:26"><a href="#r-senior"><span>2015</span>Senior System Engineer</a></li>
-      <li style="--m:32"><a href="#r-lead"><span>2017</span>Lead Engineer</a></li>
-      <li style="--m:15"><a href="#r-srlead"><span>2020</span>Senior Lead Engineer</a></li>
-      <li style="--m:34"><a href="#r-director"><span>2021</span>Engineering Director</a></li>
-      <li style="--m:28" class="now"><a href="#r-phd"><span>2024</span>PhD and LLM research</a></li>
-    </ol>
-
-    <div class="lens" role="group" aria-label="Filter experience by focus" hidden>
-      <button type="button" data-lens="all" aria-pressed="true">Everything</button>
-      <button type="button" data-lens="training" aria-pressed="false">Post-training</button>
-      <button type="button" data-lens="agents" aria-pressed="false">AI agents</button>
-      <button type="button" data-lens="platform" aria-pressed="false">Platforms</button>
-      <button type="button" data-lens="leadership" aria-pressed="false">Leadership</button>
+    <div class="section-head">
+      <h2 id="exp-h">Experience</h2>
+      <div class="lens" role="group" aria-label="Filter experience by focus" hidden>
+        <button type="button" data-lens="training" aria-pressed="true">Post-training</button>
+        <button type="button" data-lens="agents" aria-pressed="false">AI agents</button>
+        <button type="button" data-lens="platform" aria-pressed="false">Platforms</button>
+        <button type="button" data-lens="leadership" aria-pressed="false">Leadership</button>
+        <button type="button" data-lens="all" aria-pressed="false">All</button>
+      </div>
     </div>
     <p class="sr" id="lens-status" role="status"></p>
 
-    <div class="roles">
+    <div class="roles" id="roles">
       <article class="role" id="r-huawei">
-        <header><h3>LLM Research Intern</h3><p class="org">Huawei Canada</p><p class="when">Mar 2026 to present<br>Kingston, ON</p></header>
+        <header><h3>LLM Research Intern</h3><p class="org">Huawei Canada</p><p class="when">Mar 2026 to present <span>Kingston, ON</span></p></header>
         <ul>
-          <li data-t="training">Co-developed CanItDelete, a benchmark for code-deletion failures, and added deletion tasks to a 7B model’s post-training. Deletion avoidance fell by 13.9 points and SWE-bench Verified rose by 5.3. Accepted at <a href="https://arxiv.org/html/2607.28887v2" target="_blank" rel="noopener">AAAI 2027</a>.</li>
-          <li data-t="training">Co-developed RefactorForge, a refactoring data pipeline that improved a 92B coding model by 18 points on RefactorBench and 4.97 points on SWE-bench Verified. Accepted at <a href="https://arxiv.org/html/2610.33851v1" target="_blank" rel="noopener">ICSE-SEIP 2027</a>.</li>
-          <li data-t="training">Built a test-driven rejection-sampling harness that turns real code-editing tasks into verified training data. It raised EditBench scores by 4 points for a 7B model and 10 points for a 35B model.</li>
-          <li data-t="training platform">Scaled a Harbor-based distillation pipeline to 900 concurrent workflows, and cut the sandboxes needed for rejection sampling from 37,000 to 245 by sharing dependency environments.</li>
-          <li data-t="agents platform">Built the hybrid pipeline that guards a <b>Software Factory</b>: static scans plus agentic escalation catch bugs and vulnerabilities in AI-generated code, at 91% precision and 70% recall.</li>
+          <li data-t="training">Co-developed CanItDelete. Training a 7B model on deletion tasks reduced deletion avoidance by 13.9 points and raised its SWE-bench Verified score by 5.3 points. Accepted at <a href="https://arxiv.org/html/2607.28887v2" target="_blank" rel="noopener">AAAI 2027</a>.</li>
+          <li data-t="training">Co-developed RefactorForge, a data pipeline that improved a 92B model’s scores by 18 points on RefactorBench and 4.97 points on SWE-bench Verified. Accepted at <a href="https://arxiv.org/html/2610.33851v1" target="_blank" rel="noopener">ICSE-SEIP 2027</a>.</li>
+          <li data-t="training">Used test-driven rejection sampling to turn real edits into verified training data. EditBench scores rose by 4 points on a 7B model and 10 points on a 35B model.</li>
+          <li data-t="training platform">Scaled a Harbor-based distillation pipeline for concurrent workflows. Sharing dependency environments yielded a 150× reduction in the number of sandboxes needed for rejection sampling.</li>
+          <li data-t="agents platform">Integrated static scans with agent review in <b>Software Factory</b>’s code review pipeline. The pipeline detected bugs and vulnerabilities in AI-generated code with 91% precision.</li>
         </ul>
       </article>
 
       <article class="role" id="r-phd">
-        <header><h3>PhD Candidate and Graduate Research Assistant</h3><p class="org">Queen’s University, SAIL and MCIS Labs</p><p class="when">Sep 2024 to present<br>Kingston, ON</p></header>
+        <header><h3>PhD Candidate and Graduate Research Assistant</h3><p class="org">Queen’s University, SAIL and MCIS Labs</p><p class="when">Sep 2024 to present <span>Kingston, ON</span></p></header>
         <ul>
-          <li data-t="agents">Analyzed 1,899 open-source MCP servers and identified 8 types of vulnerability and 10 bug patterns that affect their security and maintainability. Published in <a href="https://dl.acm.org/doi/abs/10.1145/3814959" target="_blank" rel="noopener">ACM TOSEM</a>.</li>
-          <li data-t="agents">Developed ways to augment MCP tool descriptions that improved agents’ task success by 5.85 points and partial goal completion by 15.12%. Published in <a href="https://dl.acm.org/doi/abs/10.1145/3858625" target="_blank" rel="noopener">ACM TOSEM</a>.</li>
+          <li data-t="agents">Analyzed 1,899 open-source MCP servers and identified 8 types of vulnerability and 10 bug patterns. Published in <a href="https://dl.acm.org/doi/abs/10.1145/3814959" target="_blank" rel="noopener">ACM TOSEM</a>.</li>
+          <li data-t="agents">Improved MCP tool descriptions, raising median task success by 5.85 points and partial goal completion by 15.12%. Published in <a href="https://dl.acm.org/doi/abs/10.1145/3858625" target="_blank" rel="noopener">ACM TOSEM</a>.</li>
           <li data-t="agents">Mapped how 39 agent frameworks and 439 agentic applications are tested, identifying 13 architectural components and 10 testing patterns. Published in <a href="https://link.springer.com/article/10.1007/s10664-026-10857-9" target="_blank" rel="noopener">Empirical Software Engineering</a>.</li>
           <li data-t="agents">Designed a multi-agent system with AutoGen and Qdrant that drafts UML models from plain-language requirements.</li>
         </ul>
       </article>
 
       <article class="role" id="r-ross">
-        <header><h3>Mitacs Accelerate Intern</h3><p class="org">Ross Video</p><p class="when">May 2025 to Aug 2025<br>Remote</p></header>
+        <header><h3>Mitacs Accelerate Intern</h3><p class="org">Ross Video</p><p class="when">May 2025 to Aug 2025 <span>Remote</span></p></header>
         <ul>
           <li data-t="agents">Built a reproducible Python pipeline that uses Bayesian causal analysis to measure how AI coding assistants affect code review and merge times.</li>
-          <li data-t="agents leadership">Worked with engineering stakeholders to define what better productivity and quality would look like, and supported the selection and rollout of Cursor and Claude Code.</li>
+          <li data-t="agents leadership">Helped engineering teams define productivity and quality measures, select AI assistants and roll out Cursor and Claude Code.</li>
         </ul>
       </article>
 
       <article class="role" id="r-director">
-        <header><h3>Engineering Director</h3><p class="org">ShopUp</p><p class="when">Oct 2021 to Aug 2024<br>Dhaka, Bangladesh</p></header>
+        <header><h3>Engineering Director</h3><p class="org">ShopUp</p><p class="when">Oct 2021 to Aug 2024 <span>Dhaka, Bangladesh</span></p></header>
         <ul>
-          <li data-t="leadership">Led 26 engineers in two countries, across four teams covering lending and microfinance, logistics, and internal IT.</li>
+          <li data-t="leadership">Led 26 engineers in two countries across four teams in lending, microfinance, logistics and internal IT.</li>
           <li data-t="leadership">Led the engineering side of EY’s technical due diligence for investors, supporting ShopUp’s $109M Series B and a later Series C process.</li>
           <li data-t="leadership">Raised sprint completion from 45% to 80% and cut production defect leakage from 60% to 20%.</li>
-          <li data-t="agents platform">Architected a multichannel customer-service platform using retrieval-augmented generation that cut complaint resolution time by 35%.</li>
           <li data-t="platform">Built EventBus, a Kafka service handling 3 million events a day, with standard serialization and idempotent processing.</li>
           <li data-t="platform">Reduced incident recovery time by 30% with distributed tracing, performance monitoring and centralized logging.</li>
           <li data-t="platform leadership">Cut cloud costs by 28% through consolidation, spot instances and Argo CD workload scheduling.</li>
@@ -184,9 +257,9 @@
       </article>
 
       <article class="role" id="r-srlead">
-        <header><h3>Senior Lead Engineer, Backend Ecosystem</h3><p class="org">Grameenphone (Telenor)</p><p class="when">Jul 2020 to Oct 2021<br>Dhaka, Bangladesh</p></header>
+        <header><h3>Senior Lead Engineer, Backend Ecosystem</h3><p class="org">Grameenphone (Telenor)</p><p class="when">Jul 2020 to Oct 2021 <span>Dhaka, Bangladesh</span></p></header>
         <ul>
-          <li data-t="platform leadership">Led Grameenphone’s part in the design of an OAuth 2.0 identity platform serving 100 million users across 13 Telenor business units.</li>
+          <li data-t="platform leadership">Led Grameenphone’s design work on an OAuth 2.0 identity platform for 100 million users across 13 Telenor business units.</li>
           <li data-t="platform leadership">Mentored three DevOps teams whose services handled 500,000 orders a day at 99.98% availability.</li>
           <li data-t="platform">Designed and ran a shared microservices platform on Kubernetes, Istio and Cassandra that cut time to market by 30%.</li>
           <li data-t="platform">Introduced a zero trust architecture that reduced backend vulnerabilities by 80%.</li>
@@ -196,7 +269,7 @@
       </article>
 
       <article class="role" id="r-lead">
-        <header><h3>Lead Engineer, Customer-Facing IT</h3><p class="org">Grameenphone (Telenor)</p><p class="when">Nov 2017 to Jun 2020<br>Dhaka, Bangladesh</p></header>
+        <header><h3>Lead Engineer, Customer-Facing IT</h3><p class="org">Grameenphone (Telenor)</p><p class="when">Nov 2017 to Jun 2020 <span>Dhaka, Bangladesh</span></p></header>
         <ul>
           <li data-t="platform leadership">Led the DevOps team behind MyGP, an app with 2 million daily active users.</li>
           <li data-t="platform">Partnered with YouTube so viewers could buy mobile data while watching, which raised YouTube usage by 20%.</li>
@@ -206,7 +279,7 @@
       </article>
 
       <article class="role" id="r-senior">
-        <header><h3>Senior System Engineer, Omnichannel</h3><p class="org">Grameenphone (Telenor)</p><p class="when">Sep 2015 to Oct 2017<br>Dhaka, Bangladesh</p></header>
+        <header><h3>Senior System Engineer, Omnichannel</h3><p class="org">Grameenphone (Telenor)</p><p class="when">Sep 2015 to Oct 2017 <span>Dhaka, Bangladesh</span></p></header>
         <ul>
           <li data-t="platform leadership">Led the technical rollout of Facebook Free Basics in Bangladesh, reaching 1.5 million users.</li>
           <li data-t="platform">Built a charging gateway for direct operator billing and onboarded more than 20 partners.</li>
@@ -214,180 +287,130 @@
       </article>
 
       <article class="role" id="r-trainee">
-        <header><h3>Management Trainee, Next Business Leader Program</h3><p class="org">Grameenphone (Telenor)</p><p class="when">Aug 2014 to Aug 2015<br>Dhaka, Bangladesh</p></header>
+        <header><h3>Management Trainee, Next Business Leader Program</h3><p class="org">Grameenphone (Telenor)</p><p class="when">Aug 2014 to Aug 2015 <span>Dhaka, Bangladesh</span></p></header>
         <ul>
           <li data-t="leadership">Evaluated new products for the youth segment and proposed a new pricing algorithm.</li>
         </ul>
       </article>
 
       <article class="role" id="r-badhan">
-        <header><h3>Vice President, BUET Zone</h3><p class="org">BADHAN, volunteer blood donors’ organization</p><p class="when">Jan 2012 to Dec 2013<br>Dhaka, Bangladesh</p></header>
+        <header><h3>Vice President, BUET Zone</h3><p class="org">BADHAN, volunteer blood donors’ organization</p><p class="when">Jan 2012 to Dec 2013 <span>Dhaka, Bangladesh</span></p></header>
         <ul>
-          <li data-t="leadership">As Vice President in 2013, coordinated the zone’s seven units, kept volunteers engaged, and worked to recruit more blood donors and protect the health of regular ones.</li>
-          <li data-t="leadership">As Organizing Secretary in 2012, ran communication between the units and with other zones.</li>
+          <li data-t="leadership">Coordinated seven volunteer units in 2013, recruited blood donors and supported regular donors’ health.</li>
+          <li data-t="leadership">Managed communications across units and zones as Organizing Secretary in 2012.</li>
         </ul>
       </article>
     </div>
-  </div>
-</section>
-
-<section class="research" id="research" aria-labelledby="res-h">
-  <div class="wrap">
-    <h2 id="res-h">What I research</h2>
-    <p class="intro">Most of my work has the same shape: find a failure engineers would recognize, measure it properly, then fix it.</p>
-    <div class="res-grid">
-    <article>
-      <h3>Teaching models to delete code</h3>
-      <div>
-        <p>Ask a coding model to remove something and it often keeps the old code behind a new guard. The tests pass, and the codebase gets a little worse. My co-authors and I call this deletion avoidance.</p>
-        <p>We found the guard pattern in an estimated 29% of passing patches from leading models. So we built a benchmark to measure it and trained a model to do it less. <a href="https://arxiv.org/html/2607.28887v2" target="_blank" rel="noopener">Read the AAAI 2027 paper</a></p>
-      </div>
-      <figure class="diff">
-        <figcaption>Task: v1 configs are gone. Remove the migration.</figcaption>
-        <div class="diff-tabs" role="group" aria-label="Whose patch to show" hidden>
-          <button type="button" data-diff="model">Typical model patch</button>
-          <button type="button" data-diff="human">Developer patch</button>
-        </div>
-        <div class="panes">
-        <div class="diff-body" data-pane="model">
-<pre><code><span>  def load_config(path):</span>
-<span>      cfg = read(path)</span>
-<span class="rm">-     if cfg.version == 1:</span>
-<span class="ad">+     if SUPPORT_V1 and cfg.version == 1:</span>
-<span>          cfg = migrate_v1(cfg)</span>
-<span>      return validate(cfg)</span></code></pre>
-          <p>Tests pass. The dead code is still there, plus a flag to maintain.</p>
-        </div>
-        <div class="diff-body" data-pane="human">
-<pre><code><span>  def load_config(path):</span>
-<span>      cfg = read(path)</span>
-<span class="rm">-     if cfg.version == 1:</span>
-<span class="rm">-         cfg = migrate_v1(cfg)</span>
-<span>      return validate(cfg)</span>
-<span> </span></code></pre>
-          <p>Tests pass. The code is gone.</p>
-        </div>
-        </div>
-        <p class="note">Simplified example for illustration.</p>
-      </figure>
-    </article>
-    <article>
-      <h3>Making agents reliable</h3>
-      <div>
-        <p>An agent is only as good as the tools it calls and the tests behind it. My co-authors and I ran the first large-scale study of MCP servers and found flaws that standard scanners miss.</p>
-        <p>Then we looked at how tools are described to agents, and at what developers actually test. The parts that steer the model turned out to get the least care.</p>
-      </div>
-      <figure class="diff">
-        <figcaption>Question: is this agent ready to rely on?</figcaption>
-        <div class="diff-tabs" role="group" aria-label="Which study to show" hidden>
-          <button type="button" data-diff="security">Security</button>
-          <button type="button" data-diff="descriptions">Tool descriptions</button>
-          <button type="button" data-diff="testing">Testing</button>
-        </div>
-        <div class="panes">
-        <div class="diff-body" data-pane="security">
-          <p class="cap">Share of scanned MCP servers with each problem</p>
-          <ul class="bars">
-            <li style="--v:66%"><span>Serious code smells</span><b>66%</b></li>
-            <li style="--v:14.4%"><span>Bugs</span><b>14.4%</b></li>
-            <li style="--v:7.2%"><span>Security vulnerabilities</span><b>7.2%</b></li>
-            <li style="--v:5.5%"><span>Tool poisoning</span><b>5.5%</b></li>
-          </ul>
-          <p>Tool poisoning only shows up with MCP-specific scanning. <a href="https://dl.acm.org/doi/abs/10.1145/3814959" target="_blank" rel="noopener">Read the paper</a></p>
-        </div>
-        <div class="diff-body" data-pane="descriptions">
-          <p class="cap">Share of 856 MCP tool descriptions with each flaw</p>
-          <ul class="bars">
-            <li style="--v:89.8%"><span>Limitations not stated</span><b>89.8%</b></li>
-            <li style="--v:89.3%"><span>No usage guidelines</span><b>89.3%</b></li>
-            <li style="--v:84.3%"><span>Unclear parameters</span><b>84.3%</b></li>
-            <li style="--v:56%"><span>Unclear purpose</span><b>56%</b></li>
-          </ul>
-          <p>Better descriptions raised task success by a median of 5.85 points, though agents took more steps. <a href="https://dl.acm.org/doi/abs/10.1145/3858625" target="_blank" rel="noopener">Read the paper</a></p>
-        </div>
-        <div class="diff-body" data-pane="testing">
-          <p class="cap">Share of testing effort in agent projects, by component</p>
-          <ul class="bars">
-            <li style="--v:70%"><span>Tools and workflows</span><b>over 70%</b></li>
-            <li style="--v:5%"><span>Model planning</span><b>under 5%</b></li>
-            <li style="--v:1%"><span>Prompts</span><b>about 1%</b></li>
-          </ul>
-          <p>The least predictable parts get the least testing. <a href="https://link.springer.com/article/10.1007/s10664-026-10857-9" target="_blank" rel="noopener">Read the paper</a></p>
-        </div>
-        </div>
-        <p class="note">Figures from our published studies.</p>
-      </figure>
-    </article>
+    <div class="lens-pager" role="group" aria-label="Browse experience by focus" hidden>
+      <button type="button" class="previous" aria-label="Previous experience filter" aria-controls="roles">
+        <svg class="icon" aria-hidden="true"><use href="#down"/></svg>
+      </button>
+      <div class="lens-dots"></div>
+      <button type="button" class="next" aria-label="Next experience filter" aria-controls="roles">
+        <svg class="icon" aria-hidden="true"><use href="#down"/></svg>
+      </button>
     </div>
   </div>
 </section>
 
-<section class="wrap pubs" id="publications" aria-labelledby="pub-h">
-  <h2 id="pub-h">Publications</h2>
-  <p class="intro">425 citations and an h-index of 8 on <a href="https://scholar.google.com/citations?user=uIhYEXQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>, as of December 2026.</p>
-
-  <h3 class="group">LLMs and AI agents</h3>
-  <ol class="publist">
-    <li>
-      <h4><a href="https://arxiv.org/html/2607.28887v2" target="_blank" rel="noopener">To Add Is Machine, To Delete Is Human: Measuring and Mitigating Deletion Avoidance in LLM Code Editing</a></h4>
-      <p>A. M. Ebrahimi, <b>M. M. Hasan</b>, A. Bhatia, G. K. Rajbahadur, A. E. Hassan</p>
-      <p class="venue">AAAI 2027, main technical track (accepted)</p>
-    </li>
-    <li>
-      <h4><a href="https://arxiv.org/html/2610.33851v1" target="_blank" rel="noopener">Software Engineering LLMs: Why We Need Them and How Software Engineering Helps Build Them</a></h4>
-      <p>A. M. Ebrahimi, <b>M. M. Hasan</b>, S. S. Daneshvar, J. Lin, G. K. Rajbahadur, A. E. Hassan</p>
-      <p class="venue">ICSE 2027, software engineering in practice (accepted)</p>
-    </li>
-    <li>
-      <h4><a href="https://doi.org/10.1145/3858625" target="_blank" rel="noopener">Model Context Protocol (MCP) Tool Descriptions Are Smelly! Towards Improving AI Agent Efficiency with Augmented MCP Tool Descriptions</a></h4>
-      <p><b>M. M. Hasan</b>, H. Li, G. K. Rajbahadur, B. Adams, A. E. Hassan</p>
-      <p class="venue">ACM TOSEM, 2026. 53 citations. <a href="https://arxiv.org/abs/2602.14878" target="_blank" rel="noopener">Free on arXiv</a></p>
-    </li>
-    <li>
-      <h4><a href="https://doi.org/10.1007/s10664-026-10857-9" target="_blank" rel="noopener">An Empirical Study of Testing Practices in Open Source AI Agent Frameworks and Agentic Applications</a></h4>
-      <p><b>M. M. Hasan</b>, H. Li, E. Fallahzadeh, G. K. Rajbahadur, B. Adams, A. E. Hassan</p>
-      <p class="venue">Empirical Software Engineering, 2026. 44 citations. <a href="https://arxiv.org/abs/2509.19185" target="_blank" rel="noopener">Free on arXiv</a></p>
-    </li>
-    <li>
-      <h4><a href="https://doi.org/10.1145/3814959" target="_blank" rel="noopener">Model Context Protocol (MCP) at First Glance: Studying the Security and Maintainability of MCP Servers</a></h4>
-      <p><b>M. M. Hasan</b>, H. Li, E. Fallahzadeh, G. K. Rajbahadur, B. Adams, A. E. Hassan</p>
-      <p class="venue">ACM TOSEM, 2025. 219 citations. <a href="https://arxiv.org/abs/2506.13538" target="_blank" rel="noopener">Free on arXiv</a></p>
-    </li>
-    <li>
-      <h4><a href="https://arxiv.org/abs/2409.17473" target="_blank" rel="noopener">An Exploratory Analysis of Community-based Question-Answering Platforms and GPT-3-driven Generative AI</a></h4>
-      <p><b>M. M. Hasan</b>, M. Hasan, M. B. I. Reaz, J. U. N. Iqra</p>
-      <p class="venue">arXiv preprint, 2024. 8 citations</p>
-    </li>
-  </ol>
-
-  <h3 class="group">DevOps and software quality</h3>
-  <ol class="publist">
-    <li>
-      <h4><a href="https://doi.org/10.5220/0011969000003464" target="_blank" rel="noopener">Impact of COVID-19 on the Factors Influencing On-Time Software Project Delivery</a></h4>
-      <p>M. Islam, F. Khan, <b>M. Hasan</b>, F. Sadia, M. Hasan</p>
-      <p class="venue">ENASE 2023. 9 citations</p>
-    </li>
-    <li>
-      <h4><a href="https://doi.org/10.1109/icst53961.2022.00031" target="_blank" rel="noopener">As Code Testing: Characterizing Test Quality in Open Source Ansible Development</a></h4>
-      <p><b>M. M. Hassan</b>, A. Rahman</p>
-      <p class="venue">IEEE ICST 2022. 35 citations</p>
-    </li>
-    <li>
-      <h4><a href="https://doi.org/10.1109/compsac54236.2022.00171" target="_blank" rel="noopener">Towards Automation for MLOps: An Exploratory Study of Bot Usage in Deep Learning Libraries</a></h4>
-      <p>A. Rahman, F. A. Bhuiyan, <b>M. M. Hassan</b>, H. Shahriar, F. Wu</p>
-      <p class="venue">IEEE COMPSAC 2022. 9 citations</p>
-    </li>
-    <li>
-      <h4><a href="https://doi.org/10.1145/3416504.3424334" target="_blank" rel="noopener">Testing Practices for Infrastructure as Code</a></h4>
-      <p><b>M. M. Hasan</b>, F. A. Bhuiyan, A. Rahman</p>
-      <p class="venue">ACM SIGSOFT LANGETI workshop, 2020. 44 citations</p>
-    </li>
-  </ol>
+<section class="pubs section" id="publications" aria-labelledby="pub-h">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="pub-h">Publications</h2>
+      <a class="more" href="https://scholar.google.com/citations?user=uIhYEXQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+    <p class="pub-meta">425 citations · h-index 8 · December 2026</p>
+    <ol class="publist">
+      <li>
+        <span class="venue">AAAI 2027</span>
+        <div>
+          <h3><a href="https://arxiv.org/html/2607.28887v2" target="_blank" rel="noopener">To Add Is Machine, To Delete Is Human: Measuring and Mitigating Deletion Avoidance in LLM Code Editing&nbsp;<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></h3>
+          <p>A. M. Ebrahimi, <b>M. M. Hasan</b>, A. Bhatia, G. K. Rajbahadur, A. E. Hassan</p>
+          <p>Main technical track · Accepted</p>
+        </div>
+      </li>
+      <li>
+        <span class="venue">ICSE 2027</span>
+        <div>
+          <h3><a href="https://arxiv.org/html/2610.33851v1" target="_blank" rel="noopener">Software Engineering LLMs: Why We Need Them and How Software Engineering Helps Build Them&nbsp;<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></h3>
+          <p>A. M. Ebrahimi, <b>M. M. Hasan</b>, S. S. Daneshvar, J. Lin, G. K. Rajbahadur, A. E. Hassan</p>
+          <p>Software engineering in practice · Accepted</p>
+        </div>
+      </li>
+      <li>
+        <span class="venue">ACM TOSEM 2026</span>
+        <div>
+          <h3><a href="https://doi.org/10.1145/3858625" target="_blank" rel="noopener">Model Context Protocol (MCP) Tool Descriptions Are Smelly! Towards Improving AI Agent Efficiency with Augmented MCP Tool Descriptions&nbsp;<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></h3>
+          <p><b>M. M. Hasan</b>, H. Li, G. K. Rajbahadur, B. Adams, A. E. Hassan</p>
+          <p>53 citations · <a href="https://arxiv.org/abs/2602.14878" target="_blank" rel="noopener">arXiv</a></p>
+        </div>
+      </li>
+      <li>
+        <span class="venue">EMSE 2026</span>
+        <div>
+          <h3><a href="https://doi.org/10.1007/s10664-026-10857-9" target="_blank" rel="noopener">An Empirical Study of Testing Practices in Open Source AI Agent Frameworks and Agentic Applications&nbsp;<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></h3>
+          <p><b>M. M. Hasan</b>, H. Li, E. Fallahzadeh, G. K. Rajbahadur, B. Adams, A. E. Hassan</p>
+          <p>44 citations · <a href="https://arxiv.org/abs/2509.19185" target="_blank" rel="noopener">arXiv</a></p>
+        </div>
+      </li>
+      <li>
+        <span class="venue">ACM TOSEM 2025</span>
+        <div>
+          <h3><a href="https://doi.org/10.1145/3814959" target="_blank" rel="noopener">Model Context Protocol (MCP) at First Glance: Studying the Security and Maintainability of MCP Servers&nbsp;<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></h3>
+          <p><b>M. M. Hasan</b>, H. Li, E. Fallahzadeh, G. K. Rajbahadur, B. Adams, A. E. Hassan</p>
+          <p>219 citations · <a href="https://arxiv.org/abs/2506.13538" target="_blank" rel="noopener">arXiv</a></p>
+        </div>
+      </li>
+    </ol>
+    <button class="reveal" aria-expanded="false" aria-controls="older-papers" hidden>Show more publications</button>
+    <ol class="publist" id="older-papers" start="6">
+      <li>
+        <span class="venue">arXiv 2024</span>
+        <div>
+          <h3><a href="https://arxiv.org/abs/2409.17473" target="_blank" rel="noopener">An Exploratory Analysis of Community-based Question-Answering Platforms and GPT-3-driven Generative AI&nbsp;<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></h3>
+          <p><b>M. M. Hasan</b>, M. Hasan, M. B. I. Reaz, J. U. N. Iqra</p>
+          <p>Preprint · 8 citations</p>
+        </div>
+      </li>
+      <li>
+        <span class="venue">ENASE 2023</span>
+        <div>
+          <h3><a href="https://doi.org/10.5220/0011969000003464" target="_blank" rel="noopener">Impact of COVID-19 on the Factors Influencing On-Time Software Project Delivery&nbsp;<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></h3>
+          <p>M. Islam, F. Khan, <b>M. Hasan</b>, F. Sadia, M. Hasan</p>
+          <p>9 citations</p>
+        </div>
+      </li>
+      <li>
+        <span class="venue">IEEE ICST 2022</span>
+        <div>
+          <h3><a href="https://doi.org/10.1109/icst53961.2022.00031" target="_blank" rel="noopener">As Code Testing: Characterizing Test Quality in Open Source Ansible Development&nbsp;<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></h3>
+          <p><b>M. M. Hassan</b>, A. Rahman</p>
+          <p>35 citations</p>
+        </div>
+      </li>
+      <li>
+        <span class="venue">IEEE COMPSAC 2022</span>
+        <div>
+          <h3><a href="https://doi.org/10.1109/compsac54236.2022.00171" target="_blank" rel="noopener">Towards Automation for MLOps: An Exploratory Study of Bot Usage in Deep Learning Libraries&nbsp;<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></h3>
+          <p>A. Rahman, F. A. Bhuiyan, <b>M. M. Hassan</b>, H. Shahriar, F. Wu</p>
+          <p>9 citations</p>
+        </div>
+      </li>
+      <li>
+        <span class="venue">LANGETI 2020</span>
+        <div>
+          <h3><a href="https://doi.org/10.1145/3416504.3424334" target="_blank" rel="noopener">Testing Practices for Infrastructure as Code&nbsp;<svg class="icon" aria-hidden="true"><use href="#out"/></svg></a></h3>
+          <p><b>M. M. Hasan</b>, F. A. Bhuiyan, A. Rahman</p>
+          <p>ACM SIGSOFT workshop · 44 citations</p>
+        </div>
+      </li>
+    </ol>
+  </div>
 </section>
 
-<section class="skills" id="skills" aria-labelledby="sk-h">
+<section class="skills section" id="skills" aria-labelledby="sk-h">
   <div class="wrap">
-    <h2 id="sk-h">Skills</h2>
+    <h2 id="sk-h">Skills &amp; background</h2>
     <dl class="sk">
       <div><dt>Post-training and data</dt><dd>Supervised fine-tuning, LoRA, rejection sampling, model distillation, synthetic data, dataset curation, PyTorch, Hugging Face Transformers</dd></div>
       <div><dt>Evaluation</dt><dd>Benchmark design, agent evaluation, LLM-as-judge, ablation studies, trajectory and failure analysis, Harbor, SWE-bench</dd></div>
@@ -428,17 +451,24 @@
 </section>
 </main>
 
-<footer class="contact" id="contact">
+<footer class="contact section" id="contact">
   <div class="wrap">
-    <h2>Building better coding models, reliable agents, or the platforms and teams behind them? Let’s talk.</h2>
-    <a class="btn" href="mailto:mohammedmehedi.hasan@queensu.ca">Email me</a>
-    <ul class="links">
-      <li><a href="https://www.linkedin.com/in/mehedimdhasan/" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><a href="https://scholar.google.com/citations?user=uIhYEXQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
-      <li><a href="https://github.com/Talismanic" target="_blank" rel="noopener">GitHub</a></li>
-    </ul>
+    <div class="section-head">
+      <h2>Let’s talk.</h2>
+      <a class="more" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+    </div>
+    <a class="address" href="mailto:mohammedmehedi.hasan@queensu.ca">mohammedmehedi.hasan@queensu.ca <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+    <div class="contact-foot">
+      <ul class="links">
+        <li><a href="https://www.linkedin.com/in/mehedimdhasan/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://scholar.google.com/citations?user=uIhYEXQAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+        <li><a href="https://github.com/Talismanic" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+      <p><svg class="icon" aria-hidden="true"><use href="#pin"/></svg> Kingston, Ontario, Canada</p>
+    </div>
   </div>
 </footer>
 <script src="script.js"></script>
+<script src="landscape.js"></script>
 </body>
 </html>
