@@ -79,9 +79,8 @@ button[aria-pressed="false"].theme svg:last-child, button[aria-pressed="true"].t
 .hero-copy { position: relative; z-index: 1; width: 53% }
 h1 { font-size: clamp(2rem, 3.65vw, 3rem); letter-spacing: -.043em; line-height: 1.11; font-weight: 650; text-wrap: balance }
 h1 span { display: block }
-h1 del, h1 ins { white-space: nowrap }
-h1 del { color: var(--rm); text-decoration-thickness: .06em }
-h1 ins { color: var(--add); text-decoration: none }
+h1 del { color: var(--rm); white-space: nowrap; text-decoration-thickness: .06em }
+h1 ins { display: inline-block; max-width: 100%; color: var(--add); text-decoration: none }
 .lede { max-width: 54ch; margin-top: 1.6rem; font-size: clamp(1.03rem, 1.27vw, 1.125rem); line-height: 1.52; color: var(--light); text-wrap: pretty }
 .lede + .lede { margin-top: .8rem }
 .lede strong { color: var(--white); font-weight: 550; white-space: nowrap }
@@ -234,7 +233,7 @@ h1 ins { color: var(--add); text-decoration: none }
 @media (max-width: 760px) {
   .hero-main { padding-block: 2.65rem 1.5rem }
   .hero-copy { width: 100%; max-width: 37rem }
-  h1 { font-size: clamp(1.85rem, 8.36vw, 3rem) }
+  h1 { font-size: clamp(1.625rem, 8.1vw, 3rem) }
   .lede { margin-top: 1.2rem; font-size: 1.04rem }
   .actions { margin-top: 1.45rem }
   .landscape { position: relative; top: auto; right: auto; transform: none; width: min(80%, 22rem); margin: 1.4rem auto 0 }
